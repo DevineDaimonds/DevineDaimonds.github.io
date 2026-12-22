@@ -3,239 +3,208 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Devine Daimonds | Full Stack Developer</title>
-
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700" rel="stylesheet">
-
+  <meta name="theme-color" content="#080d1e">
+  <meta name="description" content="Devine Daimonds by Edo. Explore my web development projects and unique Tokyo experiences.">
+  <title>Devine Daimonds | Developer & Tokyo Explorer</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
 
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Devine Daimonds</h1>
-
-      <p class="subtitle">
-        Full Stack Web Developer
-      </p>
-
-      <p class="description">
-        Building modern web applications using React,
-        Node.js, PostgreSQL, Render, Neon and Vercel.
-      </p>
-
-      <a href="#projects" class="btn">
-        View Projects
-      </a>
-    </div>
-  </section>
-
-  <section class="about">
-    <div class="container">
-
-      <h2>About Me</h2>
-
-      <p>
-        こんにちは! I'm Edo.
-      </p>
-
-      <p>
-        A full-stack developer based in Japan who enjoys
-        building modern web applications, solving problems and
-        continuously learning new technologies.
-      </p>
-
-    </div>
-  </section>
-
-  <section id="projects" class="projects">
-    <div class="container">
-
-      <h2>Featured Projects</h2>
-
-      <div class="project-grid">
-
-        <div class="card">
-          <h3>🧠 SmartBrain</h3>
-
-          <p>
-            Full-stack face detection application with user authentication,
-            PostgreSQL database, Express backend and cloud deployment.
-          </p>
-
-          <ul>
-            <li>React</li>
-            <li>Node.js</li>
-            <li>PostgreSQL</li>
-            <li>Neon</li>
-            <li>Render</li>
-            <li>Vercel</li>
-          </ul>
-
-          <a href="https://facerecognitionbrain-six.vercel.app/" target="_blank">
-            Live Demo
-          </a>
-        </div>
-
-        <div class="card">
-          <h3>🤖 RoboFriends</h3>
-
-          <p>
-            React application that dynamically searches and filters robots
-            using API data and React components.
-          </p>
-
-          <ul>
-            <li>React</li>
-            <li>JavaScript</li>
-            <li>REST API</li>
-          </ul>
-
-          <a href="https://robofriends-alpha-ten.vercel.app/" target="_blank">
-            Live Demo
-          </a>
-        </div>
-
-        <div class="card">
-          <h3>🎨 Background Generator</h3>
-
-          <p>
-            Interactive RGB gradient generator with real-time updates and
-            dynamic color combinations.
-          </p>
-
-          <ul>
-            <li>JavaScript</li>
-            <li>HTML</li>
-            <li>CSS</li>
-          </ul>
-
-          <a href="https://background-generator-teal-tau.vercel.app/" target="_blank">
-            Live Demo
-          </a>
-        </div>
-
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">DEVINE<span>DAIMONDS.</span></a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#tours">Tokyo Tours</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </div>
-    </div>
-  </section>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark mode">☀️</button>
+    </nav>
+  </header>
 
-  <section class="skills">
-    <div class="container">
-
-      <h2>Skills</h2>
-
-      <div class="skills-grid">
-
-        <div>React</div>
-        <div>JavaScript</div>
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>Node.js</div>
-        <div>Express</div>
-        <div>PostgreSQL</div>
-        <div>Git</div>
-        <div>GitHub</div>
-        <div>Render</div>
-        <div>Neon</div>
-        <div>Vercel</div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="contact">
-    <div class="container">
-
-      <h2>Let's Connect</h2>
-
-      <p>
-        Interested in my work or want to collaborate?
-      </p>
-
-      <a
-        href="https://github.com/DevineDaimonds"
-        target="_blank"
-        class="btn"
-      >
-        GitHub
-      </a>
-
-    </div>
-  </section>
-<!-- TOKYO EXPERIENCES SECTION -->
-
-<section id="tours" class="tours">
-
-  <div class="container">
-
-    <h2>🏯 Tokyo Experiences</h2>
-
-    <p class="tour-intro">
-      Besides building web applications, I host unique experiences in Tokyo,
-      helping visitors discover Japan through culture, food, fashion and local insights.
-    </p>
-
-    <div class="tour-grid">
-
-      <div class="tour-card">
-        <h3>🍜 Tokyo Food & Culture Experience</h3>
-
-        <p>
-          Discover Tokyo through authentic food, local neighborhoods,
-          hidden gems and real Japanese culture.
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <div class="status-pill"><span class="status-dot"></span> Building, learning & exploring Japan</div>
+        <p class="eyebrow">HELLO, I'M EDO 👋</p>
+        <h1>Creating digital experiences.<br><span class="gradient-text">Exploring real ones.</span></h1>
+        <p class="hero-description">
+          I'm a web developer building creative applications and sharing unforgettable experiences around Tokyo.
+          Welcome to my little corner of the internet.
         </p>
-
-        <a
-          href="https://www.airbnb.com/experiences/6877962"
-          target="_blank"
-        >
-          Book on Airbnb
-        </a>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Projects <span>↗</span></a>
+          <a href="#tours" class="btn btn-outline">Discover Tokyo <span>→</span></a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/DevineDaimonds" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.instagram.com/edo__tokyo/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
       </div>
 
-      <div class="tour-card">
-        <h3>🌃 Tokyo Hidden Gems Experience</h3>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-core">EDO<span>✦</span></div>
+        <div class="floating-tag tag-code">⌘ &lt;Code /&gt;</div>
+        <div class="floating-tag tag-japan">🗼 Tokyo</div>
+        <div class="floating-tag tag-create">✦ Create</div>
+      </div>
+      <a href="#projects" class="scroll-hint">SCROLL TO EXPLORE ↓</a>
+    </section>
 
-        <p>
-          Explore another side of Tokyo with a local guide and experience
-          places most tourists never discover.
-        </p>
-
-        <a
-          href="https://www.airbnb.com/experiences/6504196"
-          target="_blank"
-        >
-          Book on Airbnb
-        </a>
+    <section id="projects" class="section content-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / MY WORK</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>From experiments to working applications. Here's what I've been building.</p>
       </div>
 
-      <div class="tour-card">
-        <h3>🎀 Tokyo Kawaii Tour</h3>
+      <div class="card-grid">
+        <article class="feature-card reveal">
+          <div class="card-visual visual-brain"><span>🧠</span><div class="visual-glow"></div></div>
+          <div class="card-content">
+            <div class="card-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+            <h3>SmartBrain</h3>
+            <p>A full-stack face detection application featuring user accounts and a connected backend.</p>
+            <div class="card-actions">
+              <a href="https://facerecognitionbrain-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-link">Live Demo ↗</a>
+              <a href="https://github.com/DevineDaimonds/facerecognitionbrain" target="_blank" rel="noopener noreferrer" class="card-link secondary-link">Source Code ↗</a>
+            </div>
+          </div>
+        </article>
 
-        <p>
-          Experience Japan's colorful kawaii culture,
-          fashion districts and unique Tokyo atmosphere.
-        </p>
+        <article class="feature-card reveal">
+          <div class="card-visual visual-gradient"><span>🎨</span><div class="visual-glow"></div></div>
+          <div class="card-content">
+            <div class="card-tags"><span>JavaScript</span><span>CSS</span><span>Interactive</span></div>
+            <h3>Background Generator</h3>
+            <p>An interactive tool for creating colorful gradients and experimenting with background designs.</p>
+            <div class="card-actions">
+              <a href="https://background-generator-edo-76d4.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-link">Live Demo ↗</a>
+              <a href="https://github.com/DevineDaimonds/background-generator" target="_blank" rel="noopener noreferrer" class="card-link secondary-link">Source Code ↗</a>
+            </div>
+          </div>
+        </article>
 
-        <a
-          href="https://www.viator.com/tours/Tokyo/Tokyo-kawaii-tour/d334-244204P1"
-          target="_blank"
-        >
-          Book on Viator
-        </a>
+        <article class="feature-card reveal">
+          <div class="card-visual visual-robot"><span>🤖</span><div class="visual-glow"></div></div>
+          <div class="card-content">
+            <div class="card-tags"><span>React</span><span>Redux</span><span>Search</span></div>
+            <h3>RoboFriends</h3>
+            <p>A searchable robot directory featuring dynamic filtering and a colorful collection of robot friends.</p>
+            <div class="card-actions">
+              <a href="https://github.com/DevineDaimonds/robofriends" target="_blank" rel="noopener noreferrer" class="card-link">View Project ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tours" class="section content-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / BEYOND THE SCREEN</p>
+        <h2>Experience <span class="gradient-text">Tokyo</span></h2>
+        <p>There's more to my world than code. Explore Japan through my Tokyo experiences.</p>
       </div>
 
-    </div>
+      <div class="card-grid">
+        <article class="tour-card reveal">
+          <div class="tour-visual tour-one"><span>⛩️</span><div class="tour-overlay">TOKYO EXPERIENCE</div></div>
+          <div class="card-content">
+            <h3>Tokyo Experience 01</h3>
+            <p>Discover a different side of Tokyo and make memories along the way.</p>
+            <a href="https://www.airbnb.com/experiences/6877962" target="_blank" rel="noopener noreferrer" class="card-link">Explore Experience ↗</a>
+          </div>
+        </article>
+        <article class="tour-card reveal">
+          <div class="tour-visual tour-two"><span>🌸</span><div class="tour-overlay">TOKYO EXPERIENCE</div></div>
+          <div class="card-content">
+            <h3>Tokyo Experience 02</h3>
+            <p>Explore Tokyo's unique atmosphere, culture, and unforgettable corners.</p>
+            <a href="https://www.airbnb.com/experiences/6504196" target="_blank" rel="noopener noreferrer" class="card-link">Explore Experience ↗</a>
+          </div>
+        </article>
+        <article class="tour-card reveal">
+          <div class="tour-visual tour-three"><span>🎀</span><div class="tour-overlay">KAWAII TOKYO</div></div>
+          <div class="card-content">
+            <h3>Tokyo Kawaii Tour</h3>
+            <p>Step into Tokyo's colorful, playful world and discover its kawaii culture.</p>
+            <a href="https://www.viator.com/tours/Tokyo/Tokyo-kawaii-tour/d334-244204P1" target="_blank" rel="noopener noreferrer" class="card-link">Explore Experience ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  </div>
+    <section id="about" class="section about-section">
+      <div class="about-panel reveal">
+        <div>
+          <p class="eyebrow">03 / ABOUT ME</p>
+          <h2>Curiosity drives <span class="gradient-text">everything.</span></h2>
+          <p>I'm Edo, based in Japan, learning and building in web development while connecting with people through Tokyo experiences.</p>
+          <p>My interests bring technology, creativity, and exploration together. Every project is another opportunity to learn something new.</p>
+          <div class="skills">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Redux</span><span>Node.js</span><span>PostgreSQL</span><span>Git & GitHub</span>
+          </div>
+          <a href="about.html" class="text-link">More About Me ↗</a>
+        </div>
+        <div class="about-symbol" aria-hidden="true">✦</div>
+      </div>
+    </section>
 
-</section>
-  <footer>
-    Built with <span class="heart">❤️</span> by Edo
+    <section id="contact" class="section contact-section reveal">
+      <p class="eyebrow">04 / LET'S CONNECT</p>
+      <h2>Let's make something <span class="gradient-text">amazing.</span></h2>
+      <p>Interested in my projects, exploring Tokyo, or simply saying hello? Find me here.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="https://github.com/DevineDaimonds" target="_blank" rel="noopener noreferrer">Visit My GitHub ↗</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/edo__tokyo/" target="_blank" rel="noopener noreferrer">Follow on Instagram ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with <span class="heart">❤️</span> by Edo</p>
+    <p>© <span id="year"></span> Devine Daimonds. Crafted with curiosity.</p>
   </footer>
 
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('dd-theme');
+    if (savedTheme === 'light') document.body.classList.add('light-mode');
+
+    function updateThemeButton() {
+      themeToggle.textContent = document.body.classList.contains('light-mode') ? '🌙' : '☀️';
+    }
+    updateThemeButton();
+
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      localStorage.setItem('dd-theme', document.body.classList.contains('light-mode') ? 'light' : 'dark');
+      updateThemeButton();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+    } else {
+      document.querySelectorAll('.reveal').forEach(element => element.classList.add('visible'));
+    }
+  </script>
 </body>
 </html>
