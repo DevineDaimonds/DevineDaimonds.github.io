@@ -20,6 +20,7 @@
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#arcade">🎮 Arcade</a>
         <a href="#tours">Tokyo Tours</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -231,6 +232,77 @@
 
       </div>
     </section>
+
+   <!-- DEVINE DAIMONDS ARCADE -->
+<section id="arcade" class="section arcade-section">
+  <div class="section-heading reveal">
+    <p class="eyebrow">02 / PLAY ZONE</p>
+    <h2>Devine <span class="gradient-text">Daimonds Arcade</span></h2>
+    <p>Catch diamonds, unlock power-ups, and beat your high score!</p>
+  </div>
+
+  <div class="arcade-shell reveal">
+    <div class="arcade-toolbar">
+      <label for="game-difficulty">
+        Difficulty
+        <select id="game-difficulty">
+          <option value="easy">Easy</option>
+          <option value="normal" selected>Normal</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+
+      <div class="arcade-toolbar-buttons">
+        <button type="button" id="game-pause">⏸ Pause</button>
+        <button type="button" id="game-sound">🔊 Sound On</button>
+      </div>
+    </div>
+
+    <div class="arcade-stats">
+      <div>💎 Score: <strong id="game-score">0</strong></div>
+      <div>🏆 Best: <strong id="game-best">0</strong></div>
+      <div>❤️ Lives: <strong id="game-lives">3</strong></div>
+      <div>🔥 Combo: <strong id="game-combo">0</strong></div>
+      <div>🛡️ Shield: <strong id="game-shield">Off</strong></div>
+    </div>
+
+    <div
+      class="game-area"
+      id="game-area"
+      tabindex="0"
+      aria-label="Diamond Catcher game area"
+    >
+      <div id="game-player" class="game-player">🧺</div>
+
+      <div id="game-overlay" class="game-overlay">
+        <div class="game-overlay-content">
+          <div class="game-overlay-icon">💎</div>
+          <h3 id="game-message">Diamond Catcher</h3>
+          <p id="game-description">
+            Catch diamonds, dodge bombs, and collect power-ups!
+          </p>
+          <button type="button" id="game-start" class="btn btn-primary">
+            ▶ Start Game
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-controls">
+      <button type="button" id="game-left" aria-label="Move left">
+        ◀ Left
+      </button>
+      <span>← → or A / D</span>
+      <button type="button" id="game-right" aria-label="Move right">
+        Right ▶
+      </button>
+    </div>
+
+    <p class="game-tip">
+      💎 +10 | 💛 +50 | 🛡️ Shield | ❤️ Extra life | 💣 Avoid!
+    </p>
+  </div>
+</section>
 
     <!-- TOKYO TOURS -->
     <section id="tours" class="section content-section">
@@ -464,6 +536,7 @@
       });
     }
   </script>
+  <script src="game.js" defer></script>
 
 </body>
 </html>
