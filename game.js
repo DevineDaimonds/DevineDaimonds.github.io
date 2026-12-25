@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const leftButton = $("game-left");
   const rightButton = $("game-right");
   const pauseButton = $("game-pause");
+  const quitButton = $("game-quit");
   const soundButton = $("game-sound");
   const difficultySelect = $("game-difficulty");
 
@@ -272,6 +273,7 @@ document.addEventListener("DOMContentLoaded", () => {
     updateStats();
 
     pauseButton.disabled = true;
+    quitButton.disabled = true;
     pauseButton.textContent = "⏸ Pause";
     difficultySelect.disabled = false;
 
@@ -282,6 +284,48 @@ document.addEventListener("DOMContentLoaded", () => {
     startButton.textContent = "🔄 Play Again";
     overlay.hidden = false;
   }
+
+  function quitGame() {
+  if (state !== "playing" && state !== "paused") return;
+
+  // Stop the animation loop
+  state = "ready";
+  cancelAnimationFrame(animationId);
+  animationId = null;
+
+  // Save the best score
+  saveBest();
+
+  // Remove falling objects
+  clearObjects();
+
+  // Reset the game
+  score = 0;
+  lives = 3;
+  combo = 0;
+  shield = false;
+  spawnTimer = 0;
+
+  keys.left = false;
+  keys.right = false;
+
+  playerX = width() / 2;
+  drawPlayer();
+
+  // Reset controls
+  pauseButton.disabled = true;
+  pauseButton.textContent = "⏸ Pause";
+  quitButton.disabled = true;
+  difficultySelect.disabled = false;
+
+  // Return to welcome screen
+  message.textContent = "Diamond Catcher 💎";
+  description.textContent = "Ready for another adventure?";
+  startButton.textContent = "▶ Start Game";
+  overlay.hidden = false;
+
+  updateStats();
+}
 
   function update(delta) {
     const direction =
@@ -381,6 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
     state = "playing";
 
     pauseButton.disabled = false;
+    quitButton.disabled = false;
     pauseButton.textContent = "⏸ Pause";
     difficultySelect.disabled = true;
 
@@ -442,6 +487,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   pauseButton.addEventListener("click", togglePause);
+  quitButton.addEventListener("click", quitGame);
 
   soundButton.addEventListener("click", async () => {
     soundEnabled = !soundEnabled;
